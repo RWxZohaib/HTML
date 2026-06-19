@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables - HTML</title>
+    <style>
+    /* Body styling to center the content */
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f4f7f6;
+        color: #333;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    h1 {
+        color: #2c3e50;
+        margin-bottom: 20px;
+    }
+
+    /* Main table styling */
+    table {
+        width: 100%;
+        max-width: 600px;
+        border-collapse: collapse; /* Borders ko aapas mein jorhta hai */
+        background-color: #ffffff;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Halka sa shadow effect */
+        border-radius: 8px;
+        overflow: hidden; /* Corners ko round rakhnay ke liye */
+    }
+
+    /* Header rows (th) design */
+    thead {
+        background-color: #2980b9; /* Professional Blue color */
+        color: #ffffff;
+    }
+
+    th {
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 14px;
+        letter-spacing: 0.5px;
+    }
+
+    /* Cells padding and alignment */
+    th, td {
+        padding: 12px 15px;
+        text-align: left;
+        border: 2px solid black;
+    }
+
+    /* Zebra striping (Alternate rows ke liye halka color) */
+    tbody tr:nth-child(even) {
+        background-color: #f8f9fa;
+    }
+
+    /* Hover effect jab mouse row ke oopar aaye */
+    tbody tr:hover {
+        background-color: #f1f1f1;
+        transition: background-color 0.2s ease;
+    }
+
+    /* Bottom row jo "Thanks" likha hai us ki styling */
+    tbody tr:last-child {
+        background-color: #ecf0f1;
+        font-weight: bold;
+        text-align: center;
+        color: #7f8c8d;
+    }
+    
+    tbody tr:last-child td {
+        text-align: center; /* Thanks text ko center alignment denay ke liye */
+    }
+</style>
+
+</head>
+<body>
+    <h1>Tables in HTML</h1>
+    <table>
+      
+        <!-- head of the table -->
+        <thead>
+<tr>
+    <th>Name
+
+        </th>
+    <th>
+        Cuntry
+        </th>
+    <th>
+        City
+        </th>
+</tr>
+        </thead>
+      
+        <!-- body of the table -->
+        <tbody>
+<tr>
+       <td>
+        Zohaib
+           
+            </td>
+       <td>
+        Pakistan
+    
+            </td>
+    <td>
+        Lahore
+            
+            </td>    
+</tr>
+<tr>
+    <td>
+        Zain
+    </td>
+    <td>
+        Pakistan
+    </td>
+    
+    <td>
+        Faislabad
+    </td>
+    
+</tr>
+<tr>
+    <td>
+        Amin
+    </td>
+    <td>
+        Pakistan
+    </td>
+    <td>
+        Karachi
+    </td>
+</tr>     
+<tr>
+    <td>Thank</td>
+    <td colspan="2">You</td>
+</tr>
+</tbody>
+    </table>
+</body>
+</html>
